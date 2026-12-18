@@ -1,49 +1,56 @@
-import { CircleCheck, CircleX } from "lucide-react"
 import EmployeeStatusBadge from "./EmployeeStatusBadge"
+import { Department, Employee } from "@/types/employee";
 
-export default function EmployeeTable () {
+type EmployeeTableProps = {
+    employees: Employee[];
+    startIndex: number
+};
+
+const genderLabel = {
+    Nu: "Nữ",
+    Nam: "Nam"
+}
+
+const departmentLabels: Record<Department,string> = {
+    tuhanh: "Phòng tự hành",
+    kinhdoanh: "Phòng kinh doanh",
+    nghiencuu: "Phòng nghiên cứu",
+    dichvu: "Phòng dịch vụ",
+}
+
+export default function EmployeeTable({ employees, startIndex }: EmployeeTableProps) {
     return (
         <div className="min-h-[300px] overflow-x-auto ">
-                    <table className="w-full min-w-[1000px] text-left whitespace-nowrap">
-                        <thead className="text-sm text-gray-800 bg-gray-100">
-                            <tr className="[&>th]:font-semibold [&>th]:p-2">
-                                <th>STT</th>
-                                <th>Họ tên</th>
-                                <th>Mã nhân viên</th>
-                                <th>Email</th>
-                                <th>Số điện thoại</th>
-                                <th>Giới tính</th>
-                                <th>Phòng ban</th>
-                                <th>Trạng thái</th>
-                            </tr>
-                        </thead>
-                        <tbody className="text-sm divide-y divide-gray-200">
-                            <tr className="[&>td]:p-2">
-                                <td>1</td>
-                                <td>Nguyễn Văn Trường</td>
-                                <td>001</td>
-                                <td>nguyentruong@gmail.com</td>
-                                <td>091234567</td>
-                                <td>Nam</td>
-                                <td>Phòng dịch vụ</td>
-                                <td>
-                                    <EmployeeStatusBadge working={true} />
-                                </td>
-                            </tr>
-                            <tr className="[&>td]:p-2">
-                                <td>2</td>
-                                <td>Nguyễn Văn Hiếu</td>
-                                <td>002</td>
-                                <td>nguyenhieug@gmail.com</td>
-                                <td>091234568</td>
-                                <td>Nam</td>
-                                <td>Phòng kinh doanh</td>
-                                <td> 
-                                    <EmployeeStatusBadge working= {false}/>
-                                </td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
+            <table className="w-full min-w-[1000px] text-left whitespace-nowrap">
+                <thead className="text-sm text-gray-800 bg-gray-100">
+                    <tr className="[&>th]:font-semibold [&>th]:p-2">
+                        <th>STT</th>
+                        <th>Họ tên</th>
+                        <th>Mã nhân viên</th>
+                        <th>Email</th>
+                        <th>Số điện thoại</th>
+                        <th>Giới tính</th>
+                        <th>Phòng ban</th>
+                        <th>Trạng thái</th>
+                    </tr>
+                </thead>
+                <tbody className="text-sm divide-y divide-gray-200">
+                    {employees.map((emp, index) => (
+                    <tr key={emp.id} className="[&>td]:p-2">
+                        <td>{startIndex + index +1}</td>
+                        <td>{emp.fullName}</td>
+                        <td>{emp.employeeCode}</td>
+                        <td>{emp.email}</td>
+                        <td>{emp.phoneNumber}</td>
+                        <td>{genderLabel[emp.gender]}</td>
+                        <td>{departmentLabels[emp.department]}</td>
+                        <td>
+                            <EmployeeStatusBadge working={emp.isWorking} />
+                        </td>
+                    </tr>
+                    ))}
+                </tbody>
+            </table>
+        </div>
     )
 }
