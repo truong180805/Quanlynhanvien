@@ -27,10 +27,10 @@ export default function EmployeeToolbar ({
     return(
         <div className="flex justify-between items-center">
                     <div className="flex gap-2 p-2 text-sm">
-                        <button onClick={() => onSortChange("newest")} className={`px-2 py-1 ${sortOder === "newest" ? "bg-gray-200" :"bg-white"} text-gray-800 rounded-sm`}>
+                        <button onClick={() => onSortChange("newest")} className={`px-2 py-1 ${sortOder === "newest" ? "bg-gray-200" :"bg-white cursor-pointer"} text-gray-800 rounded-sm`}>
                             Mới nhất
                         </button>
-                        <button onClick={() => onSortChange("oldest")} className={`px-2 py-1 ${sortOder === "oldest" ? "bg-gray-200" : "bg-white"} text-gray-800 rounded-sm`}>
+                        <button onClick={() => onSortChange("oldest")} className={`px-2 py-1 ${sortOder === "oldest" ? "bg-gray-200" : "bg-white cursor-pointer"} text-gray-800 rounded-sm`}>
                             Cũ nhất
                         </button>
                     </div>
@@ -45,7 +45,7 @@ export default function EmployeeToolbar ({
                             className="px-2.5 py-1 text-sm border border-gray-200 rounded-sm outline-none focus:border-gray-400"
                             />
                         )}
-                        <button type="button" onClick={handleToggleSearch} className="px-2 py-1 mr-2 border border-gray-200 rounded-sm">
+                        <button type="button" onClick={handleToggleSearch} className="px-2 py-1 mr-2 border border-gray-200 rounded-sm cursor-pointer">
                             {isSearchOpen ? <XIcon size={18}/> : <Search size={18} />}
                         </button>
                     </div>

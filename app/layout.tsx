@@ -1,7 +1,6 @@
 import type { ReactNode } from "react";
 import type { Metadata } from "next";
 import "./globals.css";
-import { title } from "process";
 
 export const metadata: Metadata =  {
   title: "Quản lý nhân viên",

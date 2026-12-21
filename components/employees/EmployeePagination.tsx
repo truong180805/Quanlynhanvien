@@ -29,7 +29,7 @@ export default function EmployeePagination ({
                         <select
                         value={pageSize}
                         onChange={(e) => onPageSizeChange(Number(e.target.value))}
-                         className="bg-white rounded-xl shadow-md">
+                         className="bg-white rounded-xl shadow-md cursor-pointer">
                             <option value="10">10</option>
                             <option value="15">15</option>
                             <option value="20">20</option>
@@ -46,14 +46,14 @@ export default function EmployeePagination ({
                         disabled = {isFirstPage}
                         onClick={() => onPageChange(currentPage - 1)}
                         type="button" 
-                        className="disabled:opacity-40">
+                        className="disabled:opacity-40 cursor-pointer disabled:cursor-default">
                             <ChevronLeft size={15}/>
                         </button>
                         <button 
                         disabled = {isLastPage}
                         onClick={() => onPageChange(currentPage +1)}
                         type="button"
-                        className="disabled:opacity-40">
+                        className="disabled:opacity-40 cursor-pointer disabled:cursor-default">
                             <ChevronRight size={15}/>
                         </button>
                     </div>

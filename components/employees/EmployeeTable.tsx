@@ -47,6 +47,7 @@ export default function EmployeeTable({ employees, startIndex }: EmployeeTablePr
                         <td>
                             <EmployeeStatusBadge working={emp.isWorking} />
                         </td>
+                       
                     </tr>
                     ))}
                 </tbody>
