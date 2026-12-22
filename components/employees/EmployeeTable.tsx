@@ -3,7 +3,6 @@ import { formatDate } from "@/utils/formatDate";
 import EmployeeStatusBadge from "./EmployeeStatusBadge"
 import { Department, Employee } from "@/types/employee";
 import { useRouter } from "next/navigation";
-import { use } from "react";
 
 type EmployeeTableProps = {
     employees: Employee[];
@@ -50,7 +49,11 @@ export default function EmployeeTable({ employees, startIndex }: EmployeeTablePr
                         <td>{emp.email}</td>
                         <td>{emp.phoneNumber}</td>
                         <td>{genderLabel[emp.gender]}</td>
-                        <td>{departmentLabels[emp.department]}</td>
+                        <td>
+                            {(emp.departments ?? [emp.department])
+                                .map((department) => departmentLabels[department])
+                                .join(", ")}
+                        </td>
                         <td>
                             <EmployeeStatusBadge working={emp.isWorking} />
                         </td>

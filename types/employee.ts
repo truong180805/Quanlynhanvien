@@ -13,6 +13,14 @@ export type Employee = {
     department: Department;
     isWorking: boolean;
     createdAt: Date;
+    birthDate?: string;
+    startDate?: string;
+    schoolLevel?: string;
+    address?: string;
+    role?: string;
+    departments?: Department[];
+    avatar?: File;
+    attachments?: File[];
 }
 
 export type EmployeeFormData = Omit<Employee, "id" | "createdAt">;
