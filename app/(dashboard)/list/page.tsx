@@ -7,7 +7,7 @@ import EmployeeToolbar from "@/components/employees/EmployeeToolbar";
 import EmployeeTable from "@/components/employees/EmployeeTable";
 import EmployeePagination from "@/components/employees/EmployeePagination";
 import { StatusFilter, DepartmentFilterValue, SortOrder } from "@/types/employee";
-import { mockEmployees } from "@/data/employees";
+import { useEmployees } from "@/contexts/EmployeeContext";
 import { useState } from "react";
 
 
@@ -18,8 +18,9 @@ export default function ListPage () {
     const [sortOrder, setSortOder] = useState<SortOrder>("newest");
     const [currentPage, setCurrentPage] = useState(1);
     const [pageSize, setPageSize] = useState(10);
+    const { employees } = useEmployees();
 
-    const departmentEmployees = mockEmployees.filter((employee) =>{
+    const departmentEmployees = employees.filter((employee) =>{
         if (departmentFilter === "all"){
             return true;
         }

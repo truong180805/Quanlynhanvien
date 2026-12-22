@@ -1,3 +1,4 @@
+import { EmployeeProvider } from "@/contexts/EmployeeContext";
 import type { ReactNode } from "react";
 import type { Metadata } from "next";
 import "./globals.css";
@@ -15,7 +16,7 @@ export default function RootLayout ({children} : LayoutProps){
   return (
     <html lang = "vi">
       <body className="bg-gray-100">
-        {children}
+        <EmployeeProvider>{children}</EmployeeProvider>
       </body>
     </html>
   )

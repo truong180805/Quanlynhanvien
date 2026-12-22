@@ -14,3 +14,5 @@ export type Employee = {
     isWorking: boolean;
     createdAt: Date;
 }
+
+export type EmployeeFormData = Omit<Employee, "id" | "createdAt">;

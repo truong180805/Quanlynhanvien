@@ -1,5 +1,9 @@
+"use client"
+import { formatDate } from "@/utils/formatDate";
 import EmployeeStatusBadge from "./EmployeeStatusBadge"
 import { Department, Employee } from "@/types/employee";
+import { useRouter } from "next/navigation";
+import { use } from "react";
 
 type EmployeeTableProps = {
     employees: Employee[];
@@ -19,6 +23,8 @@ const departmentLabels: Record<Department,string> = {
 }
 
 export default function EmployeeTable({ employees, startIndex }: EmployeeTableProps) {
+    const router = useRouter();
+    
     return (
         <div className="min-h-[300px] overflow-x-auto ">
             <table className="w-full min-w-[1000px] text-left whitespace-nowrap">
@@ -32,11 +38,12 @@ export default function EmployeeTable({ employees, startIndex }: EmployeeTablePr
                         <th>Giới tính</th>
                         <th>Phòng ban</th>
                         <th>Trạng thái</th>
+                        <th>Ngày tạo</th>
                     </tr>
                 </thead>
                 <tbody className="text-sm divide-y divide-gray-200">
                     {employees.map((emp, index) => (
-                    <tr key={emp.id} className="[&>td]:p-2">
+                    <tr key={emp.id} onClick={() => router.push(`/edit/${emp.id}`)} className="[&>td]:p-2 [&>td]:cursor-pointer">
                         <td>{startIndex + index +1}</td>
                         <td>{emp.fullName}</td>
                         <td>{emp.employeeCode}</td>
@@ -47,7 +54,9 @@ export default function EmployeeTable({ employees, startIndex }: EmployeeTablePr
                         <td>
                             <EmployeeStatusBadge working={emp.isWorking} />
                         </td>
-                       
+                       <td>
+                        {formatDate(emp.createdAt)}
+                       </td>
                     </tr>
                     ))}
                 </tbody>
