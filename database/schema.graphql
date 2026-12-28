@@ -894,3 +894,1405 @@ input DepartmentCondition {
   """Checks for equality with the object’s `updatedAt` field."""
   updatedAt: Datetime
 }
+
+"""
+The root mutation type which contains root level fields which mutate data.
+"""
+type Mutation {
+  """Creates a single `SequelizeDatum`."""
+  createSequelizeDatum(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: CreateSequelizeDatumInput!
+  ): CreateSequelizeDatumPayload
+
+  """Creates a single `SequelizeMeta`."""
+  createSequelizeMeta(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: CreateSequelizeMetaInput!
+  ): CreateSequelizeMetaPayload
+
+  """Creates a single `Department`."""
+  createDepartment(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: CreateDepartmentInput!
+  ): CreateDepartmentPayload
+
+  """Creates a single `EmployeeAttachment`."""
+  createEmployeeAttachment(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: CreateEmployeeAttachmentInput!
+  ): CreateEmployeeAttachmentPayload
+
+  """Creates a single `EmployeeDepartment`."""
+  createEmployeeDepartment(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: CreateEmployeeDepartmentInput!
+  ): CreateEmployeeDepartmentPayload
+
+  """Creates a single `Employee`."""
+  createEmployee(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: CreateEmployeeInput!
+  ): CreateEmployeePayload
+
+  """
+  Updates a single `SequelizeDatum` using its globally unique id and a patch.
+  """
+  updateSequelizeDatum(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: UpdateSequelizeDatumInput!
+  ): UpdateSequelizeDatumPayload
+
+  """Updates a single `SequelizeDatum` using a unique key and a patch."""
+  updateSequelizeDatumByName(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: UpdateSequelizeDatumByNameInput!
+  ): UpdateSequelizeDatumPayload
+
+  """
+  Updates a single `SequelizeMeta` using its globally unique id and a patch.
+  """
+  updateSequelizeMeta(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: UpdateSequelizeMetaInput!
+  ): UpdateSequelizeMetaPayload
+
+  """Updates a single `SequelizeMeta` using a unique key and a patch."""
+  updateSequelizeMetaByName(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: UpdateSequelizeMetaByNameInput!
+  ): UpdateSequelizeMetaPayload
+
+  """
+  Updates a single `Department` using its globally unique id and a patch.
+  """
+  updateDepartment(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: UpdateDepartmentInput!
+  ): UpdateDepartmentPayload
+
+  """Updates a single `Department` using a unique key and a patch."""
+  updateDepartmentById(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: UpdateDepartmentByIdInput!
+  ): UpdateDepartmentPayload
+
+  """Updates a single `Department` using a unique key and a patch."""
+  updateDepartmentByCode(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: UpdateDepartmentByCodeInput!
+  ): UpdateDepartmentPayload
+
+  """
+  Updates a single `EmployeeAttachment` using its globally unique id and a patch.
+  """
+  updateEmployeeAttachment(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: UpdateEmployeeAttachmentInput!
+  ): UpdateEmployeeAttachmentPayload
+
+  """Updates a single `EmployeeAttachment` using a unique key and a patch."""
+  updateEmployeeAttachmentById(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: UpdateEmployeeAttachmentByIdInput!
+  ): UpdateEmployeeAttachmentPayload
+
+  """
+  Updates a single `EmployeeDepartment` using its globally unique id and a patch.
+  """
+  updateEmployeeDepartment(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: UpdateEmployeeDepartmentInput!
+  ): UpdateEmployeeDepartmentPayload
+
+  """Updates a single `EmployeeDepartment` using a unique key and a patch."""
+  updateEmployeeDepartmentByEmployeeIdAndDepartmentId(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: UpdateEmployeeDepartmentByEmployeeIdAndDepartmentIdInput!
+  ): UpdateEmployeeDepartmentPayload
+
+  """Updates a single `Employee` using its globally unique id and a patch."""
+  updateEmployee(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: UpdateEmployeeInput!
+  ): UpdateEmployeePayload
+
+  """Updates a single `Employee` using a unique key and a patch."""
+  updateEmployeeById(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: UpdateEmployeeByIdInput!
+  ): UpdateEmployeePayload
+
+  """Updates a single `Employee` using a unique key and a patch."""
+  updateEmployeeByEmployeeCode(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: UpdateEmployeeByEmployeeCodeInput!
+  ): UpdateEmployeePayload
+
+  """Updates a single `Employee` using a unique key and a patch."""
+  updateEmployeeByEmail(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: UpdateEmployeeByEmailInput!
+  ): UpdateEmployeePayload
+
+  """Deletes a single `SequelizeDatum` using its globally unique id."""
+  deleteSequelizeDatum(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: DeleteSequelizeDatumInput!
+  ): DeleteSequelizeDatumPayload
+
+  """Deletes a single `SequelizeDatum` using a unique key."""
+  deleteSequelizeDatumByName(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: DeleteSequelizeDatumByNameInput!
+  ): DeleteSequelizeDatumPayload
+
+  """Deletes a single `SequelizeMeta` using its globally unique id."""
+  deleteSequelizeMeta(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: DeleteSequelizeMetaInput!
+  ): DeleteSequelizeMetaPayload
+
+  """Deletes a single `SequelizeMeta` using a unique key."""
+  deleteSequelizeMetaByName(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: DeleteSequelizeMetaByNameInput!
+  ): DeleteSequelizeMetaPayload
+
+  """Deletes a single `Department` using its globally unique id."""
+  deleteDepartment(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: DeleteDepartmentInput!
+  ): DeleteDepartmentPayload
+
+  """Deletes a single `Department` using a unique key."""
+  deleteDepartmentById(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: DeleteDepartmentByIdInput!
+  ): DeleteDepartmentPayload
+
+  """Deletes a single `Department` using a unique key."""
+  deleteDepartmentByCode(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: DeleteDepartmentByCodeInput!
+  ): DeleteDepartmentPayload
+
+  """Deletes a single `EmployeeAttachment` using its globally unique id."""
+  deleteEmployeeAttachment(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: DeleteEmployeeAttachmentInput!
+  ): DeleteEmployeeAttachmentPayload
+
+  """Deletes a single `EmployeeAttachment` using a unique key."""
+  deleteEmployeeAttachmentById(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: DeleteEmployeeAttachmentByIdInput!
+  ): DeleteEmployeeAttachmentPayload
+
+  """Deletes a single `EmployeeDepartment` using its globally unique id."""
+  deleteEmployeeDepartment(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: DeleteEmployeeDepartmentInput!
+  ): DeleteEmployeeDepartmentPayload
+
+  """Deletes a single `EmployeeDepartment` using a unique key."""
+  deleteEmployeeDepartmentByEmployeeIdAndDepartmentId(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: DeleteEmployeeDepartmentByEmployeeIdAndDepartmentIdInput!
+  ): DeleteEmployeeDepartmentPayload
+
+  """Deletes a single `Employee` using its globally unique id."""
+  deleteEmployee(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: DeleteEmployeeInput!
+  ): DeleteEmployeePayload
+
+  """Deletes a single `Employee` using a unique key."""
+  deleteEmployeeById(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: DeleteEmployeeByIdInput!
+  ): DeleteEmployeePayload
+
+  """Deletes a single `Employee` using a unique key."""
+  deleteEmployeeByEmployeeCode(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: DeleteEmployeeByEmployeeCodeInput!
+  ): DeleteEmployeePayload
+
+  """Deletes a single `Employee` using a unique key."""
+  deleteEmployeeByEmail(
+    """
+    The exclusive input argument for this mutation. An object type, make sure to see documentation for this object’s fields.
+    """
+    input: DeleteEmployeeByEmailInput!
+  ): DeleteEmployeePayload
+}
+
+"""The output of our create `SequelizeDatum` mutation."""
+type CreateSequelizeDatumPayload {
+  """
+  The exact same `clientMutationId` that was provided in the mutation input,
+  unchanged and unused. May be used by a client to track mutations.
+  """
+  clientMutationId: String
+
+  """The `SequelizeDatum` that was created by this mutation."""
+  sequelizeDatum: SequelizeDatum
+
+  """
+  Our root query field type. Allows us to run any query from our mutation payload.
+  """
+  query: Query
+
+  """An edge for our `SequelizeDatum`. May be used by Relay 1."""
+  sequelizeDatumEdge(
+    """The method to use when ordering `SequelizeDatum`."""
+    orderBy: [SequelizeDataOrderBy!] = [PRIMARY_KEY_ASC]
+  ): SequelizeDataEdge
+}
+
+"""All input for the create `SequelizeDatum` mutation."""
+input CreateSequelizeDatumInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+
+  """The `SequelizeDatum` to be created by this mutation."""
+  sequelizeDatum: SequelizeDatumInput!
+}
+
+"""An input for mutations affecting `SequelizeDatum`"""
+input SequelizeDatumInput {
+  name: String!
+}
+
+"""The output of our create `SequelizeMeta` mutation."""
+type CreateSequelizeMetaPayload {
+  """
+  The exact same `clientMutationId` that was provided in the mutation input,
+  unchanged and unused. May be used by a client to track mutations.
+  """
+  clientMutationId: String
+
+  """The `SequelizeMeta` that was created by this mutation."""
+  sequelizeMeta: SequelizeMeta
+
+  """
+  Our root query field type. Allows us to run any query from our mutation payload.
+  """
+  query: Query
+
+  """An edge for our `SequelizeMeta`. May be used by Relay 1."""
+  sequelizeMetaEdge(
+    """The method to use when ordering `SequelizeMeta`."""
+    orderBy: [SequelizeMetasOrderBy!] = [PRIMARY_KEY_ASC]
+  ): SequelizeMetasEdge
+}
+
+"""All input for the create `SequelizeMeta` mutation."""
+input CreateSequelizeMetaInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+
+  """The `SequelizeMeta` to be created by this mutation."""
+  sequelizeMeta: SequelizeMetaInput!
+}
+
+"""An input for mutations affecting `SequelizeMeta`"""
+input SequelizeMetaInput {
+  name: String!
+}
+
+"""The output of our create `Department` mutation."""
+type CreateDepartmentPayload {
+  """
+  The exact same `clientMutationId` that was provided in the mutation input,
+  unchanged and unused. May be used by a client to track mutations.
+  """
+  clientMutationId: String
+
+  """The `Department` that was created by this mutation."""
+  department: Department
+
+  """
+  Our root query field type. Allows us to run any query from our mutation payload.
+  """
+  query: Query
+
+  """An edge for our `Department`. May be used by Relay 1."""
+  departmentEdge(
+    """The method to use when ordering `Department`."""
+    orderBy: [DepartmentsOrderBy!] = [PRIMARY_KEY_ASC]
+  ): DepartmentsEdge
+}
+
+"""All input for the create `Department` mutation."""
+input CreateDepartmentInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+
+  """The `Department` to be created by this mutation."""
+  department: DepartmentInput!
+}
+
+"""An input for mutations affecting `Department`"""
+input DepartmentInput {
+  id: Int
+  code: String!
+  name: String!
+  createdAt: Datetime
+  updatedAt: Datetime
+}
+
+"""The output of our create `EmployeeAttachment` mutation."""
+type CreateEmployeeAttachmentPayload {
+  """
+  The exact same `clientMutationId` that was provided in the mutation input,
+  unchanged and unused. May be used by a client to track mutations.
+  """
+  clientMutationId: String
+
+  """The `EmployeeAttachment` that was created by this mutation."""
+  employeeAttachment: EmployeeAttachment
+
+  """
+  Our root query field type. Allows us to run any query from our mutation payload.
+  """
+  query: Query
+
+  """
+  Reads a single `Employee` that is related to this `EmployeeAttachment`.
+  """
+  employeeByEmployeeId: Employee
+
+  """An edge for our `EmployeeAttachment`. May be used by Relay 1."""
+  employeeAttachmentEdge(
+    """The method to use when ordering `EmployeeAttachment`."""
+    orderBy: [EmployeeAttachmentsOrderBy!] = [PRIMARY_KEY_ASC]
+  ): EmployeeAttachmentsEdge
+}
+
+"""All input for the create `EmployeeAttachment` mutation."""
+input CreateEmployeeAttachmentInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+
+  """The `EmployeeAttachment` to be created by this mutation."""
+  employeeAttachment: EmployeeAttachmentInput!
+}
+
+"""An input for mutations affecting `EmployeeAttachment`"""
+input EmployeeAttachmentInput {
+  id: Int
+  employeeId: Int!
+  fileName: String!
+  storageKey: String!
+  mimeType: String
+  fileSize: BigInt
+  createdAt: Datetime
+}
+
+"""The output of our create `EmployeeDepartment` mutation."""
+type CreateEmployeeDepartmentPayload {
+  """
+  The exact same `clientMutationId` that was provided in the mutation input,
+  unchanged and unused. May be used by a client to track mutations.
+  """
+  clientMutationId: String
+
+  """The `EmployeeDepartment` that was created by this mutation."""
+  employeeDepartment: EmployeeDepartment
+
+  """
+  Our root query field type. Allows us to run any query from our mutation payload.
+  """
+  query: Query
+
+  """
+  Reads a single `Employee` that is related to this `EmployeeDepartment`.
+  """
+  employeeByEmployeeId: Employee
+
+  """
+  Reads a single `Department` that is related to this `EmployeeDepartment`.
+  """
+  departmentByDepartmentId: Department
+
+  """An edge for our `EmployeeDepartment`. May be used by Relay 1."""
+  employeeDepartmentEdge(
+    """The method to use when ordering `EmployeeDepartment`."""
+    orderBy: [EmployeeDepartmentsOrderBy!] = [PRIMARY_KEY_ASC]
+  ): EmployeeDepartmentsEdge
+}
+
+"""All input for the create `EmployeeDepartment` mutation."""
+input CreateEmployeeDepartmentInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+
+  """The `EmployeeDepartment` to be created by this mutation."""
+  employeeDepartment: EmployeeDepartmentInput!
+}
+
+"""An input for mutations affecting `EmployeeDepartment`"""
+input EmployeeDepartmentInput {
+  employeeId: Int!
+  departmentId: Int!
+}
+
+"""The output of our create `Employee` mutation."""
+type CreateEmployeePayload {
+  """
+  The exact same `clientMutationId` that was provided in the mutation input,
+  unchanged and unused. May be used by a client to track mutations.
+  """
+  clientMutationId: String
+
+  """The `Employee` that was created by this mutation."""
+  employee: Employee
+
+  """
+  Our root query field type. Allows us to run any query from our mutation payload.
+  """
+  query: Query
+
+  """Reads a single `Department` that is related to this `Employee`."""
+  departmentByDepartmentId: Department
+
+  """An edge for our `Employee`. May be used by Relay 1."""
+  employeeEdge(
+    """The method to use when ordering `Employee`."""
+    orderBy: [EmployeesOrderBy!] = [PRIMARY_KEY_ASC]
+  ): EmployeesEdge
+}
+
+"""All input for the create `Employee` mutation."""
+input CreateEmployeeInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+
+  """The `Employee` to be created by this mutation."""
+  employee: EmployeeInput!
+}
+
+"""An input for mutations affecting `Employee`"""
+input EmployeeInput {
+  id: Int
+  fullName: String!
+  employeeCode: String!
+  email: String!
+  phoneNumber: String!
+  gender: String!
+  departmentId: Int!
+  isWorking: Boolean
+  birthDate: Date
+  startDate: Date
+  schoolLevel: String
+  address: String
+  role: String
+  avatarUrl: String
+  createdAt: Datetime
+  updatedAt: Datetime
+}
+
+"""The output of our update `SequelizeDatum` mutation."""
+type UpdateSequelizeDatumPayload {
+  """
+  The exact same `clientMutationId` that was provided in the mutation input,
+  unchanged and unused. May be used by a client to track mutations.
+  """
+  clientMutationId: String
+
+  """The `SequelizeDatum` that was updated by this mutation."""
+  sequelizeDatum: SequelizeDatum
+
+  """
+  Our root query field type. Allows us to run any query from our mutation payload.
+  """
+  query: Query
+
+  """An edge for our `SequelizeDatum`. May be used by Relay 1."""
+  sequelizeDatumEdge(
+    """The method to use when ordering `SequelizeDatum`."""
+    orderBy: [SequelizeDataOrderBy!] = [PRIMARY_KEY_ASC]
+  ): SequelizeDataEdge
+}
+
+"""All input for the `updateSequelizeDatum` mutation."""
+input UpdateSequelizeDatumInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+
+  """
+  The globally unique `ID` which will identify a single `SequelizeDatum` to be updated.
+  """
+  nodeId: ID!
+
+  """
+  An object where the defined keys will be set on the `SequelizeDatum` being updated.
+  """
+  sequelizeDatumPatch: SequelizeDatumPatch!
+}
+
+"""
+Represents an update to a `SequelizeDatum`. Fields that are set will be updated.
+"""
+input SequelizeDatumPatch {
+  name: String
+}
+
+"""All input for the `updateSequelizeDatumByName` mutation."""
+input UpdateSequelizeDatumByNameInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+
+  """
+  An object where the defined keys will be set on the `SequelizeDatum` being updated.
+  """
+  sequelizeDatumPatch: SequelizeDatumPatch!
+  name: String!
+}
+
+"""The output of our update `SequelizeMeta` mutation."""
+type UpdateSequelizeMetaPayload {
+  """
+  The exact same `clientMutationId` that was provided in the mutation input,
+  unchanged and unused. May be used by a client to track mutations.
+  """
+  clientMutationId: String
+
+  """The `SequelizeMeta` that was updated by this mutation."""
+  sequelizeMeta: SequelizeMeta
+
+  """
+  Our root query field type. Allows us to run any query from our mutation payload.
+  """
+  query: Query
+
+  """An edge for our `SequelizeMeta`. May be used by Relay 1."""
+  sequelizeMetaEdge(
+    """The method to use when ordering `SequelizeMeta`."""
+    orderBy: [SequelizeMetasOrderBy!] = [PRIMARY_KEY_ASC]
+  ): SequelizeMetasEdge
+}
+
+"""All input for the `updateSequelizeMeta` mutation."""
+input UpdateSequelizeMetaInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+
+  """
+  The globally unique `ID` which will identify a single `SequelizeMeta` to be updated.
+  """
+  nodeId: ID!
+
+  """
+  An object where the defined keys will be set on the `SequelizeMeta` being updated.
+  """
+  sequelizeMetaPatch: SequelizeMetaPatch!
+}
+
+"""
+Represents an update to a `SequelizeMeta`. Fields that are set will be updated.
+"""
+input SequelizeMetaPatch {
+  name: String
+}
+
+"""All input for the `updateSequelizeMetaByName` mutation."""
+input UpdateSequelizeMetaByNameInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+
+  """
+  An object where the defined keys will be set on the `SequelizeMeta` being updated.
+  """
+  sequelizeMetaPatch: SequelizeMetaPatch!
+  name: String!
+}
+
+"""The output of our update `Department` mutation."""
+type UpdateDepartmentPayload {
+  """
+  The exact same `clientMutationId` that was provided in the mutation input,
+  unchanged and unused. May be used by a client to track mutations.
+  """
+  clientMutationId: String
+
+  """The `Department` that was updated by this mutation."""
+  department: Department
+
+  """
+  Our root query field type. Allows us to run any query from our mutation payload.
+  """
+  query: Query
+
+  """An edge for our `Department`. May be used by Relay 1."""
+  departmentEdge(
+    """The method to use when ordering `Department`."""
+    orderBy: [DepartmentsOrderBy!] = [PRIMARY_KEY_ASC]
+  ): DepartmentsEdge
+}
+
+"""All input for the `updateDepartment` mutation."""
+input UpdateDepartmentInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+
+  """
+  The globally unique `ID` which will identify a single `Department` to be updated.
+  """
+  nodeId: ID!
+
+  """
+  An object where the defined keys will be set on the `Department` being updated.
+  """
+  departmentPatch: DepartmentPatch!
+}
+
+"""
+Represents an update to a `Department`. Fields that are set will be updated.
+"""
+input DepartmentPatch {
+  id: Int
+  code: String
+  name: String
+  createdAt: Datetime
+  updatedAt: Datetime
+}
+
+"""All input for the `updateDepartmentById` mutation."""
+input UpdateDepartmentByIdInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+
+  """
+  An object where the defined keys will be set on the `Department` being updated.
+  """
+  departmentPatch: DepartmentPatch!
+  id: Int!
+}
+
+"""All input for the `updateDepartmentByCode` mutation."""
+input UpdateDepartmentByCodeInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+
+  """
+  An object where the defined keys will be set on the `Department` being updated.
+  """
+  departmentPatch: DepartmentPatch!
+  code: String!
+}
+
+"""The output of our update `EmployeeAttachment` mutation."""
+type UpdateEmployeeAttachmentPayload {
+  """
+  The exact same `clientMutationId` that was provided in the mutation input,
+  unchanged and unused. May be used by a client to track mutations.
+  """
+  clientMutationId: String
+
+  """The `EmployeeAttachment` that was updated by this mutation."""
+  employeeAttachment: EmployeeAttachment
+
+  """
+  Our root query field type. Allows us to run any query from our mutation payload.
+  """
+  query: Query
+
+  """
+  Reads a single `Employee` that is related to this `EmployeeAttachment`.
+  """
+  employeeByEmployeeId: Employee
+
+  """An edge for our `EmployeeAttachment`. May be used by Relay 1."""
+  employeeAttachmentEdge(
+    """The method to use when ordering `EmployeeAttachment`."""
+    orderBy: [EmployeeAttachmentsOrderBy!] = [PRIMARY_KEY_ASC]
+  ): EmployeeAttachmentsEdge
+}
+
+"""All input for the `updateEmployeeAttachment` mutation."""
+input UpdateEmployeeAttachmentInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+
+  """
+  The globally unique `ID` which will identify a single `EmployeeAttachment` to be updated.
+  """
+  nodeId: ID!
+
+  """
+  An object where the defined keys will be set on the `EmployeeAttachment` being updated.
+  """
+  employeeAttachmentPatch: EmployeeAttachmentPatch!
+}
+
+"""
+Represents an update to a `EmployeeAttachment`. Fields that are set will be updated.
+"""
+input EmployeeAttachmentPatch {
+  id: Int
+  employeeId: Int
+  fileName: String
+  storageKey: String
+  mimeType: String
+  fileSize: BigInt
+  createdAt: Datetime
+}
+
+"""All input for the `updateEmployeeAttachmentById` mutation."""
+input UpdateEmployeeAttachmentByIdInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+
+  """
+  An object where the defined keys will be set on the `EmployeeAttachment` being updated.
+  """
+  employeeAttachmentPatch: EmployeeAttachmentPatch!
+  id: Int!
+}
+
+"""The output of our update `EmployeeDepartment` mutation."""
+type UpdateEmployeeDepartmentPayload {
+  """
+  The exact same `clientMutationId` that was provided in the mutation input,
+  unchanged and unused. May be used by a client to track mutations.
+  """
+  clientMutationId: String
+
+  """The `EmployeeDepartment` that was updated by this mutation."""
+  employeeDepartment: EmployeeDepartment
+
+  """
+  Our root query field type. Allows us to run any query from our mutation payload.
+  """
+  query: Query
+
+  """
+  Reads a single `Employee` that is related to this `EmployeeDepartment`.
+  """
+  employeeByEmployeeId: Employee
+
+  """
+  Reads a single `Department` that is related to this `EmployeeDepartment`.
+  """
+  departmentByDepartmentId: Department
+
+  """An edge for our `EmployeeDepartment`. May be used by Relay 1."""
+  employeeDepartmentEdge(
+    """The method to use when ordering `EmployeeDepartment`."""
+    orderBy: [EmployeeDepartmentsOrderBy!] = [PRIMARY_KEY_ASC]
+  ): EmployeeDepartmentsEdge
+}
+
+"""All input for the `updateEmployeeDepartment` mutation."""
+input UpdateEmployeeDepartmentInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+
+  """
+  The globally unique `ID` which will identify a single `EmployeeDepartment` to be updated.
+  """
+  nodeId: ID!
+
+  """
+  An object where the defined keys will be set on the `EmployeeDepartment` being updated.
+  """
+  employeeDepartmentPatch: EmployeeDepartmentPatch!
+}
+
+"""
+Represents an update to a `EmployeeDepartment`. Fields that are set will be updated.
+"""
+input EmployeeDepartmentPatch {
+  employeeId: Int
+  departmentId: Int
+}
+
+"""
+All input for the `updateEmployeeDepartmentByEmployeeIdAndDepartmentId` mutation.
+"""
+input UpdateEmployeeDepartmentByEmployeeIdAndDepartmentIdInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+
+  """
+  An object where the defined keys will be set on the `EmployeeDepartment` being updated.
+  """
+  employeeDepartmentPatch: EmployeeDepartmentPatch!
+  employeeId: Int!
+  departmentId: Int!
+}
+
+"""The output of our update `Employee` mutation."""
+type UpdateEmployeePayload {
+  """
+  The exact same `clientMutationId` that was provided in the mutation input,
+  unchanged and unused. May be used by a client to track mutations.
+  """
+  clientMutationId: String
+
+  """The `Employee` that was updated by this mutation."""
+  employee: Employee
+
+  """
+  Our root query field type. Allows us to run any query from our mutation payload.
+  """
+  query: Query
+
+  """Reads a single `Department` that is related to this `Employee`."""
+  departmentByDepartmentId: Department
+
+  """An edge for our `Employee`. May be used by Relay 1."""
+  employeeEdge(
+    """The method to use when ordering `Employee`."""
+    orderBy: [EmployeesOrderBy!] = [PRIMARY_KEY_ASC]
+  ): EmployeesEdge
+}
+
+"""All input for the `updateEmployee` mutation."""
+input UpdateEmployeeInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+
+  """
+  The globally unique `ID` which will identify a single `Employee` to be updated.
+  """
+  nodeId: ID!
+
+  """
+  An object where the defined keys will be set on the `Employee` being updated.
+  """
+  employeePatch: EmployeePatch!
+}
+
+"""
+Represents an update to a `Employee`. Fields that are set will be updated.
+"""
+input EmployeePatch {
+  id: Int
+  fullName: String
+  employeeCode: String
+  email: String
+  phoneNumber: String
+  gender: String
+  departmentId: Int
+  isWorking: Boolean
+  birthDate: Date
+  startDate: Date
+  schoolLevel: String
+  address: String
+  role: String
+  avatarUrl: String
+  createdAt: Datetime
+  updatedAt: Datetime
+}
+
+"""All input for the `updateEmployeeById` mutation."""
+input UpdateEmployeeByIdInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+
+  """
+  An object where the defined keys will be set on the `Employee` being updated.
+  """
+  employeePatch: EmployeePatch!
+  id: Int!
+}
+
+"""All input for the `updateEmployeeByEmployeeCode` mutation."""
+input UpdateEmployeeByEmployeeCodeInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+
+  """
+  An object where the defined keys will be set on the `Employee` being updated.
+  """
+  employeePatch: EmployeePatch!
+  employeeCode: String!
+}
+
+"""All input for the `updateEmployeeByEmail` mutation."""
+input UpdateEmployeeByEmailInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+
+  """
+  An object where the defined keys will be set on the `Employee` being updated.
+  """
+  employeePatch: EmployeePatch!
+  email: String!
+}
+
+"""The output of our delete `SequelizeDatum` mutation."""
+type DeleteSequelizeDatumPayload {
+  """
+  The exact same `clientMutationId` that was provided in the mutation input,
+  unchanged and unused. May be used by a client to track mutations.
+  """
+  clientMutationId: String
+
+  """The `SequelizeDatum` that was deleted by this mutation."""
+  sequelizeDatum: SequelizeDatum
+  deletedSequelizeDatumId: ID
+
+  """
+  Our root query field type. Allows us to run any query from our mutation payload.
+  """
+  query: Query
+
+  """An edge for our `SequelizeDatum`. May be used by Relay 1."""
+  sequelizeDatumEdge(
+    """The method to use when ordering `SequelizeDatum`."""
+    orderBy: [SequelizeDataOrderBy!] = [PRIMARY_KEY_ASC]
+  ): SequelizeDataEdge
+}
+
+"""All input for the `deleteSequelizeDatum` mutation."""
+input DeleteSequelizeDatumInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+
+  """
+  The globally unique `ID` which will identify a single `SequelizeDatum` to be deleted.
+  """
+  nodeId: ID!
+}
+
+"""All input for the `deleteSequelizeDatumByName` mutation."""
+input DeleteSequelizeDatumByNameInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+  name: String!
+}
+
+"""The output of our delete `SequelizeMeta` mutation."""
+type DeleteSequelizeMetaPayload {
+  """
+  The exact same `clientMutationId` that was provided in the mutation input,
+  unchanged and unused. May be used by a client to track mutations.
+  """
+  clientMutationId: String
+
+  """The `SequelizeMeta` that was deleted by this mutation."""
+  sequelizeMeta: SequelizeMeta
+  deletedSequelizeMetaId: ID
+
+  """
+  Our root query field type. Allows us to run any query from our mutation payload.
+  """
+  query: Query
+
+  """An edge for our `SequelizeMeta`. May be used by Relay 1."""
+  sequelizeMetaEdge(
+    """The method to use when ordering `SequelizeMeta`."""
+    orderBy: [SequelizeMetasOrderBy!] = [PRIMARY_KEY_ASC]
+  ): SequelizeMetasEdge
+}
+
+"""All input for the `deleteSequelizeMeta` mutation."""
+input DeleteSequelizeMetaInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+
+  """
+  The globally unique `ID` which will identify a single `SequelizeMeta` to be deleted.
+  """
+  nodeId: ID!
+}
+
+"""All input for the `deleteSequelizeMetaByName` mutation."""
+input DeleteSequelizeMetaByNameInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+  name: String!
+}
+
+"""The output of our delete `Department` mutation."""
+type DeleteDepartmentPayload {
+  """
+  The exact same `clientMutationId` that was provided in the mutation input,
+  unchanged and unused. May be used by a client to track mutations.
+  """
+  clientMutationId: String
+
+  """The `Department` that was deleted by this mutation."""
+  department: Department
+  deletedDepartmentId: ID
+
+  """
+  Our root query field type. Allows us to run any query from our mutation payload.
+  """
+  query: Query
+
+  """An edge for our `Department`. May be used by Relay 1."""
+  departmentEdge(
+    """The method to use when ordering `Department`."""
+    orderBy: [DepartmentsOrderBy!] = [PRIMARY_KEY_ASC]
+  ): DepartmentsEdge
+}
+
+"""All input for the `deleteDepartment` mutation."""
+input DeleteDepartmentInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+
+  """
+  The globally unique `ID` which will identify a single `Department` to be deleted.
+  """
+  nodeId: ID!
+}
+
+"""All input for the `deleteDepartmentById` mutation."""
+input DeleteDepartmentByIdInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+  id: Int!
+}
+
+"""All input for the `deleteDepartmentByCode` mutation."""
+input DeleteDepartmentByCodeInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+  code: String!
+}
+
+"""The output of our delete `EmployeeAttachment` mutation."""
+type DeleteEmployeeAttachmentPayload {
+  """
+  The exact same `clientMutationId` that was provided in the mutation input,
+  unchanged and unused. May be used by a client to track mutations.
+  """
+  clientMutationId: String
+
+  """The `EmployeeAttachment` that was deleted by this mutation."""
+  employeeAttachment: EmployeeAttachment
+  deletedEmployeeAttachmentId: ID
+
+  """
+  Our root query field type. Allows us to run any query from our mutation payload.
+  """
+  query: Query
+
+  """
+  Reads a single `Employee` that is related to this `EmployeeAttachment`.
+  """
+  employeeByEmployeeId: Employee
+
+  """An edge for our `EmployeeAttachment`. May be used by Relay 1."""
+  employeeAttachmentEdge(
+    """The method to use when ordering `EmployeeAttachment`."""
+    orderBy: [EmployeeAttachmentsOrderBy!] = [PRIMARY_KEY_ASC]
+  ): EmployeeAttachmentsEdge
+}
+
+"""All input for the `deleteEmployeeAttachment` mutation."""
+input DeleteEmployeeAttachmentInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+
+  """
+  The globally unique `ID` which will identify a single `EmployeeAttachment` to be deleted.
+  """
+  nodeId: ID!
+}
+
+"""All input for the `deleteEmployeeAttachmentById` mutation."""
+input DeleteEmployeeAttachmentByIdInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+  id: Int!
+}
+
+"""The output of our delete `EmployeeDepartment` mutation."""
+type DeleteEmployeeDepartmentPayload {
+  """
+  The exact same `clientMutationId` that was provided in the mutation input,
+  unchanged and unused. May be used by a client to track mutations.
+  """
+  clientMutationId: String
+
+  """The `EmployeeDepartment` that was deleted by this mutation."""
+  employeeDepartment: EmployeeDepartment
+  deletedEmployeeDepartmentId: ID
+
+  """
+  Our root query field type. Allows us to run any query from our mutation payload.
+  """
+  query: Query
+
+  """
+  Reads a single `Employee` that is related to this `EmployeeDepartment`.
+  """
+  employeeByEmployeeId: Employee
+
+  """
+  Reads a single `Department` that is related to this `EmployeeDepartment`.
+  """
+  departmentByDepartmentId: Department
+
+  """An edge for our `EmployeeDepartment`. May be used by Relay 1."""
+  employeeDepartmentEdge(
+    """The method to use when ordering `EmployeeDepartment`."""
+    orderBy: [EmployeeDepartmentsOrderBy!] = [PRIMARY_KEY_ASC]
+  ): EmployeeDepartmentsEdge
+}
+
+"""All input for the `deleteEmployeeDepartment` mutation."""
+input DeleteEmployeeDepartmentInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+
+  """
+  The globally unique `ID` which will identify a single `EmployeeDepartment` to be deleted.
+  """
+  nodeId: ID!
+}
+
+"""
+All input for the `deleteEmployeeDepartmentByEmployeeIdAndDepartmentId` mutation.
+"""
+input DeleteEmployeeDepartmentByEmployeeIdAndDepartmentIdInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+  employeeId: Int!
+  departmentId: Int!
+}
+
+"""The output of our delete `Employee` mutation."""
+type DeleteEmployeePayload {
+  """
+  The exact same `clientMutationId` that was provided in the mutation input,
+  unchanged and unused. May be used by a client to track mutations.
+  """
+  clientMutationId: String
+
+  """The `Employee` that was deleted by this mutation."""
+  employee: Employee
+  deletedEmployeeId: ID
+
+  """
+  Our root query field type. Allows us to run any query from our mutation payload.
+  """
+  query: Query
+
+  """Reads a single `Department` that is related to this `Employee`."""
+  departmentByDepartmentId: Department
+
+  """An edge for our `Employee`. May be used by Relay 1."""
+  employeeEdge(
+    """The method to use when ordering `Employee`."""
+    orderBy: [EmployeesOrderBy!] = [PRIMARY_KEY_ASC]
+  ): EmployeesEdge
+}
+
+"""All input for the `deleteEmployee` mutation."""
+input DeleteEmployeeInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+
+  """
+  The globally unique `ID` which will identify a single `Employee` to be deleted.
+  """
+  nodeId: ID!
+}
+
+"""All input for the `deleteEmployeeById` mutation."""
+input DeleteEmployeeByIdInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+  id: Int!
+}
+
+"""All input for the `deleteEmployeeByEmployeeCode` mutation."""
+input DeleteEmployeeByEmployeeCodeInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+  employeeCode: String!
+}
+
+"""All input for the `deleteEmployeeByEmail` mutation."""
+input DeleteEmployeeByEmailInput {
+  """
+  An arbitrary string value with no semantic meaning. Will be included in the
+  payload verbatim. May be used to track mutations by the client.
+  """
+  clientMutationId: String
+  email: String!
+}
